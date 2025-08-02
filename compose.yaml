@@ -1,0 +1,7 @@
+﻿services:
+  frontappcitacoesblazor:
+    image: frontappcitacoesblazor
+    build:
+      context: .
+      dockerfile: FrontAppCitacoesBlazor/Dockerfile
+
